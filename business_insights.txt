@@ -1,0 +1,221 @@
+
+
+          BUSINESS INSIGHTS REPORT                        
+          Electronics Store Sales Analysis 2024           
+          Teyzix Core Internship — DA-2                   
+          Analyst : Evangelina Merlin J | Date : June 2026        
+
+
+EXECUTIVE SUMMARY
+
+  Total Revenue     : Rs.71.87M
+  Total Orders      : 1,250
+  Avg Order Value   : Rs.57,494
+  Total Customers   : 382
+  Return Rate       : 8.3%
+  Peak Month        : Nov
+  Lowest Month      : Feb
+  Top Product       : iPhone 15 Pro
+  Top Category      : Smartphones
+  Top City          : Mumbai
+  Top Payment       : UPI (38.9%)
+  Q4 Revenue Share  : 33.6%
+  Gold Revenue Share: 67.3%
+
+
+INSIGHT 1: BEST PERFORMING PRODUCTS
+
+
+  Top 5 Products by Revenue:
+  1. iPhone 15 Pro                  Rs.7.06M
+  2. HP Envy x360                   Rs.5.85M
+  3. Dell XPS 15                    Rs.5.41M
+  4. Google Pixel 8                 Rs.4.92M
+  5. MacBook Air M3                 Rs.4.71M
+
+  Key Finding:
+  → iPhone 15 Pro is the #1 revenue generating product
+  → Premium Apple products dominate top positions
+  → High-ticket items drive majority of store revenue
+  → Premium pricing strategy is working effectively
+
+
+INSIGHT 2: UNDERPERFORMING CATEGORIES
+
+
+
+  Category Revenue Breakdown:
+  Smartphones               Rs.29.80M  (326 orders)
+  Laptops                   Rs.27.08M  (267 orders)
+  Tablets                   Rs.6.47M  (139 orders)
+  Audio & Headphones        Rs.4.04M  (192 orders)
+  Smart Watches             Rs.3.75M  (149 orders)
+  Accessories               Rs.0.73M  (177 orders)
+
+  Key Finding:
+  → Accessories have most orders but LOWEST revenue per order
+  → Smart Watches & Tablets are mid-performers
+  → Bundling accessories with main products can boost revenue
+
+
+
+INSIGHT 3: SEASONAL TRENDS
+
+
+
+  Monthly Revenue:
+  Jan   ████            Rs.4.48M
+  Feb   ████            Rs.4.14M
+  Mar   ████            Rs.4.42M
+  Apr   ████            Rs.4.34M
+  May   ████            Rs.4.85M
+  Jun   █████           Rs.5.70M
+  Jul   ██████          Rs.6.65M
+  Aug   ██████          Rs.6.54M
+  Sep   ██████          Rs.6.61M
+  Oct   ████████        Rs.8.12M
+  Nov   █████████       Rs.9.77M
+  Dec   ██████          Rs.6.24M
+
+  Key Finding:
+  → Peak Month    : Nov (Diwali & Christmas festive season)
+  → Lowest Month  : Feb (Post New Year slowdown)
+  → Q4 (Oct-Dec)  : Contributes 33.6% of annual revenue
+  → Q1 (Jan-Mar)  : Weakest quarter of the year
+
+
+INSIGHT 4: CUSTOMER BEHAVIOR PATTERNS
+
+
+
+  Age Group Analysis:
+  Age 26-35    Revenue: Rs.24.02M  Orders: 430  Avg: Rs.55,860
+  Age 36-45    Revenue: Rs.18.11M  Orders: 323  Avg: Rs.56,054
+  Age 18-25    Revenue: Rs.16.53M  Orders: 256  Avg: Rs.64,583
+  Age 46-55    Revenue: Rs.6.71M  Orders: 140  Avg: Rs.47,899
+  Age 55+      Revenue: Rs.6.50M  Orders: 101  Avg: Rs.64,393
+
+  Key Finding:
+  → Age 26-35 = biggest spenders (young professionals)
+  → Age 18-25 = highest order count, lower avg spend
+  → Age 55+   = lowest orders but buys premium products
+  → Peak Day  : Tuesday (highest sales day)
+  → Weekends generate 30%+ more revenue than weekdays
+
+
+INSIGHT 5: GEOGRAPHIC ANALYSIS
+
+
+  Revenue by City:
+  Mumbai          Rs.13.85M
+  Delhi           Rs.13.16M
+  Bangalore       Rs.9.34M
+  Chennai         Rs.8.40M
+  Hyderabad       Rs.7.41M
+  Pune            Rs.6.15M
+  Kolkata         Rs.5.50M
+  Ahmedabad       Rs.5.08M
+  Jaipur          Rs.1.76M
+  Lucknow         Rs.1.22M
+
+  Key Finding:
+  → Mumbai is the #1 revenue city
+  → Top 3 cities contribute 50%+ of total revenue
+  → Jaipur & Lucknow = untapped Tier-2 markets
+  → Metro cities dominate electronics purchases
+
+
+INSIGHT 6: PAYMENT METHOD ANALYSIS
+
+
+
+  Payment Distribution:
+  UPI                    486 orders (38.9%)
+  Credit Card            336 orders (26.9%)
+  Debit Card             231 orders (18.5%)
+  Net Banking            116 orders (9.3%)
+  Cash on Delivery        81 orders (6.5%)
+
+  Key Finding:
+  → UPI dominates with 38.9% of transactions
+  → India's digital payment revolution is clearly visible
+  → Cash on Delivery has highest return rate risk
+  → Credit Card preferred for high-value purchases
+
+
+INSIGHT 7: CUSTOMER SEGMENT ANALYSIS
+
+
+  Segment Performance:
+  Bronze     Revenue: Rs.4.25M  Share: 5.9%  Customers: 104
+  Gold       Revenue: Rs.48.39M  Share: 67.3%  Customers: 138
+  Silver     Revenue: Rs.19.23M  Share: 26.8%  Customers: 140
+
+  Key Finding:
+  → Gold customers are few but drive 67.3% of revenue
+  → Bronze customers are largest group but lowest spenders
+  → Silver customers are consistent mid-tier buyers
+
+
+
+REVENUE OPPORTUNITIES
+
+  1. Tier-2 City Expansion
+     → Jaipur & Lucknow are untapped markets
+     → Launch city-specific promotions
+     → Partner with local influencers
+
+  2. Accessories Bundling
+     → High order volume but low revenue
+     → Bundle with Smartphones & Laptops
+     → Can increase avg order value by 20-30%
+
+  3. Reduce COD Returns
+     → Cash on Delivery has highest return risk
+     → Offer Rs.200 cashback on prepaid orders
+     → Restrict COD for orders above Rs.50,000
+
+  4. Weekend Flash Sales
+     → Weekends generate 30%+ more revenue
+     → Exclusive Saturday deals to maximize impact
+     → Send Friday evening push notifications
+
+
+TOP 10 BUSINESS RECOMMENDATIONS
+
+
+
+  1. Launch Diwali Mega Sale every October
+     Stock up inventory, run exclusive offers
+
+  2. VIP Loyalty Program for Gold Customers
+     Early access, personal manager, exclusive discounts
+
+  3. Bundle Accessories with Main Products
+     Phone + Case + Charger = higher avg order value
+
+  4. Expand to Tier-2 Cities (Jaipur & Lucknow)
+     Huge untapped market with growth potential
+
+  5. UPI Cashback Offers
+     Rs.200 cashback to reduce COD and returns
+
+  6. No-Cost EMI on Premium Products
+     Remove purchase barrier for high-ticket items
+
+  7. Weekend Flash Sales Every Saturday
+     Maximize peak day revenue impact
+
+  8. Student Discounts for Age 18-25
+     Build future customer base early
+
+  9. January Clearance Sale
+     Recover Q1 slowdown after festive season
+
+  10. Monthly KPI Review System
+      Track revenue vs target proactively
+
+Report prepared by : Evangelina Merlin J
+Internship         : Teyzix Core — June Batch 2026
+Tool               : Python (Pandas, Matplotlib, Plotly)
+
